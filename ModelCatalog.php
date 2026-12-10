@@ -119,9 +119,9 @@ class ModelCatalog implements ModelCatalogInterface {
         if ( 200 !== $statusCode ) {
             $errorMessage = $this->extractErrorMessage( $response );
 
-            throw new RuntimeException( null !== $errorMessage ? \sprintf( 'Cannot retrieve models from the Ollama API (Status code: %d): "%s".',
+            throw new RuntimeException( null !== $errorMessage ? \sprintf( 'Cannot retrieve models from the Smartbrew API (Status code: %d): "%s".',
                 $statusCode,
-                $errorMessage ) : \sprintf( 'Cannot retrieve models from the Ollama API (Status code: %d).',
+                $errorMessage ) : \sprintf( 'Cannot retrieve models from the Smartbrew API (Status code: %d).',
                 $statusCode ) );
         }
 
